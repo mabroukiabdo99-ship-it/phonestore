@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhoneStore - Achats</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="achats">
+  <header id="navbar"></header>
+  <main>
+    <h1>Achats</h1>
+    <div id="achats-liste" class="grid"></div>
+    <div id="total"></div>
+
+    <form id="commande-form">
+      <label for="nom">Nom complet</label>
+      <input id="nom" type="text" required>
+      <label for="telephone">Téléphone</label>
+      <input id="telephone" type="tel" required>
+      <button class="btn" type="submit">Commander</button>
+    </form>
+    <p id="order-msg"></p>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
